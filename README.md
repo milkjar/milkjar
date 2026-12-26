@@ -39,6 +39,11 @@ The goal is simple: teach myself to code by building a **robotic hand** that cop
 | **[hand-tracking](https://github.com/milkjar/hand-tracking)** | knows which fingers are up | building |
 | **desk buddy** | a tiny robot with moods | next |
 | **robotic hand** | copies my hand in real time | the dream |
+<h2 align="center">got tips?</h2>
+
+<p align="center">
+I'm still learning, so if you know a better way to do something, or you spot what I'm about to break next, <a href="https://github.com/milkjar/milkjar/issues/new">let me know here</a>.
+</p>
 
 </div>
 
