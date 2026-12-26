@@ -1,69 +1,45 @@
-div align="center">
+<div align="center">
 
-<img src="milkjar.gif" width="100%" alt="A pixel art milk jar robot that waves, then falls asleep">
+<img src="hands.gif" width="100%" alt="A human hand and a robot hand reaching for each other, drawn in white dots">
 
-### i teach tiny robots to have feelings 🥛
+# hi, i'm milkjar
+
+**computer engineer in progress**
+
+`tiny robots, big feelings`
 
 </div>
 
----
+<h2 align="center">about me</h2>
 
-## 🔨 who let me near a soldering iron???
+<img src="jar.gif" align="right" width="280" alt="A dotted milk jar robot that waves and falls asleep">
 
 I'm a computer engineer learning how to build and innovate things by *(purposefully... ahem)* breaking them and learning from my mistakes.
 
-> **things broken on purpose:** 0  
-> **things I'll say I broke on purpose:** all of them
+I like robots that react to people, especially the ones with a face.
 
----
+Right now I'm teaching my webcam to read **hand movements** with Python. Next is an **ESP32 desk buddy** that sleeps while I study and gets grumpy when it's loud.
 
-## 🧃 what's in the jar
+The goal is simple: teach myself to code by building a **robotic hand** that copies mine in real time, and only burn a few parts on the way.
 
-```cpp
-void loop() {
-  drink(milk);
-  build("something that blinks");
-  if (itBreaks) {
-    cry(5);       
-    debug();
-  }
-}
-```
+<br clear="all">
 
-## 🔬 the lab
+<h2 align="center">tech stack</h2>
 
-| | project | what it does | status |
-|:-:|---|---|---|
-| 🖐️ | **[hand-tracking](https://github.com/milkjar/hand-tracking)** | my webcam knows which fingers are up | 🟡 cooking |
-| 😴 | **desk buddy** | sleeps while I study, gets grumpy when it's loud | 💭 dreaming |
-| 🦾 | **robotic hand** | copies my hand in real time | 💭 dreaming |
+<p align="center">
+<img src="icons.svg" width="588" alt="Java, Python, C++, ESP32, Arduino, OpenCV, GitHub">
+</p>
 
-## 🧰 ingredients
+<h2 align="center">projects</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<br>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+| project | what it does | status |
+|:--|:--|:-:|
+| **[hand-tracking](https://github.com/milkjar/hand-tracking)** | knows which fingers are up | building |
+| **desk buddy** | a tiny robot with moods | next |
+| **robotic hand** | copies my hand in real time | the dream |
 
 </div>
 
-<details>
-<summary><b>🍪 click for a secret</b></summary>
-<br>
 
-The robot up there falls asleep if you watch it long enough. The real one will too, once I build it.
-
-</details>
-
----
-
-<div align="center">
-
-**best before:** when the battery dies 🔋
-
-</div>
