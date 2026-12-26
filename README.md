@@ -2,13 +2,13 @@ div align="center">
 
 <img src="milkjar.gif" width="100%" alt="A pixel art milk jar robot that waves, then falls asleep">
 
-### i teach tiny robots to have feelings 🥛🤖
+### i teach tiny robots to have feelings 🥛
 
 </div>
 
 ---
 
-## 🔨 who let me near a soldering iron
+## 🔨 who let me near a soldering iron???
 
 I'm a computer engineer learning how to build and innovate things by *(purposefully... ahem)* breaking them and learning from my mistakes.
 
