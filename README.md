@@ -1,12 +1,19 @@
-<div align="center">
+div align="center">
 
 <img src="milkjar.gif" width="100%" alt="A pixel art milk jar robot that waves, then falls asleep">
 
 ### i teach tiny robots to have feelings 🥛🤖
 
-*computer engineering student · breaks things, then fixes them*
-
 </div>
+
+---
+
+## 🔨 who let me near a soldering iron
+
+I'm a computer engineer learning how to build and innovate things by *(purposefully... ahem)* breaking them and learning from my mistakes.
+
+> **things broken on purpose:** 0  
+> **things I'll say I broke on purpose:** all of them
 
 ---
 
@@ -17,7 +24,7 @@ void loop() {
   drink(milk);
   build("something that blinks");
   if (itBreaks) {
-    cry(5);        
+    cry(5);       
     debug();
   }
 }
