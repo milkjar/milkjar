@@ -12,7 +12,7 @@
 
 <h2 align="center">about me</h2>
 
-<img src="jar.gif" align="right" width="280" alt="A dotted milk jar robot that waves and falls asleep">
+<img src="jar.gif" align="right" width="280" hspace="14" alt="A dotted milk jar robot that waves and falls asleep">
 
 I'm a computer engineer learning how to build and innovate things by *(purposefully... ahem)* breaking them and learning from my mistakes.
 
@@ -39,12 +39,19 @@ The goal is simple: teach myself to code by building a **robotic hand** that cop
 | **[hand-tracking](https://github.com/milkjar/hand-tracking)** | knows which fingers are up | building |
 | **desk buddy** | a tiny robot with moods | next |
 | **robotic hand** | copies my hand in real time | the dream |
+
+</div>
+
+<h2 align="center">github stats</h2>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=milkjar&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=8B949E&dates=8B949E" alt="milkjar's GitHub streak and total contributions">
+</p>
+
 <h2 align="center">got tips?</h2>
 
 <p align="center">
 I'm still learning, so if you know a better way to do something, or you spot what I'm about to break next, <a href="https://github.com/milkjar/milkjar/issues/new">let me know here</a>.
 </p>
-
-</div>
 
 
