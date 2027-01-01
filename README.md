@@ -36,7 +36,7 @@ The goal is simple: teach myself to code by building a **robotic hand** that cop
 
 | project | what it does | status |
 |:--|:--|:-:|
-| **[mooshu](https://github.com/milkjar/DeskBuddy-Mooshu)** | a desk buddy who naps and dreams while I study | coded, building him next |
+| **[mooshu](https://github.com/milkjar/DeskBuddy-Mooshu)** | a desk buddy who naps and dreams while I code | coded, building him next |
 | **hand-tracking** | knows which fingers are up | building |
 | **robotic hand** | copies my hand in real time | the dream |
 
