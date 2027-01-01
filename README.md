@@ -18,7 +18,7 @@ I'm a computer engineer learning how to build and innovate things by *(purposefu
 
 I like robots that react to people, especially the ones with a face.
 
-Right now I'm teaching my webcam to read **hand movements** with Python. Next is an **ESP32 desk buddy** that sleeps while I study and gets grumpy when it's loud.
+Right now I'm building **Mooshu**, an ESP32 desk buddy who dreams about a cow in space while I code and gets grumpy if I quit early. I'm also teaching my webcam to read **hand movements** with Python for my next project.
 
 The goal is simple: teach myself to code by building a **robotic hand** that copies mine in real time, and only burn a few parts on the way.
 
